@@ -1,0 +1,5 @@
+com\ecommerce\inventoryservice\controller\InventoryController.class
+com\ecommerce\inventoryservice\repository\ProductRepository.class
+com\ecommerce\inventoryservice\service\InventoryService.class
+com\ecommerce\inventoryservice\InventoryServiceApplication.class
+com\ecommerce\inventoryservice\entity\Product.class
